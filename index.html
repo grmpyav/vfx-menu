@@ -1,0 +1,56 @@
+<style>
+.dropdown {
+  position: relative;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+}
+
+.dropbtn {
+  background-color: #111;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.dropbtn:hover {
+  background-color: #444;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #222;
+  min-width: 200px;
+  border-radius: 6px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  display: block;
+  transition: 0.2s;
+}
+
+.dropdown-content a:hover {
+  background-color: #555;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+
+<div class="dropdown">
+  <button class="dropbtn">VFX Projects</button>
+  <div class="dropdown-content">
+    <a href="URL_DE_TU_PAGINA_COMPOSICION">Composición</a>
+    <a href="URL_DE_TU_PAGINA_3D">3D y Simulación</a>
+    <a href="URL_DE_TU_PAGINA_MOTION">Motion Graphics</a>
+    <a href="URL_DE_TU_PAGINA_COLOR">Color Grading</a>
+  </div>
+</div>
